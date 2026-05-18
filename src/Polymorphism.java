@@ -8,7 +8,7 @@ public class Polymorphism {
      */
     public static String getStudentRole(Person p) {
         // TODO: right now for student, it is not returning the role to be student.
-        return p.role;
+        return p.getRole();
     }
 }
 
@@ -23,6 +23,10 @@ class Person {
     public String getName() {
         return this.name;
     }
+
+    public String getRole() {
+        return this.role;
+    }
 }
 
 class Student extends Person {
@@ -32,5 +36,8 @@ class Student extends Person {
     public Student(String name, String studentId) {
         super(name);
         this.studentId = studentId;
+    }
+    public String getRole() {
+        return this.role;
     }
 }
