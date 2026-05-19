@@ -20,10 +20,14 @@ At the bottom of the handout, you will find some hints and tips for the various 
 
 # TASK 0: Fork this repo
 
-For this task, you will need to fork this repo at: https://github.com/CSC207-2026S-UofT/Lab2-Branching-and-Merging.
+Note: If you are in lab, your TA will share a different URL for you to fork from, so that you
+can make pull requests to that repo during the Task 3 activity during the lab.
+
+During lab, you should not fork directly from https://github.com/CSC207-2024F-UofT/Lab2.
+If you miss the lab and work on this after, you should use this URL though.
 
 - [x] Make a fork of this repo and clone a local copy (as you did in Lab 1).
-  - **Important**: make sure to **uncheck** the option to only fork the main branch, as the repo
+  - **Important**: make sure to uncheck the option to only fork the main branch, as the repo
   contains two branches you will use later in this lab.
 
 For you to think: you actually have access to clone the original repo - so why won't we just work on this local copy, why do we need to fork?
@@ -38,7 +42,7 @@ Fixing the bug is not the main focus of this task, if you are stuck, feel free t
   that you are now on the `task_1` branch.
 - [x] Open the TODO tool window (`View -> Tool Windows -> TODO`) and click on the TASK 1 TODO listed.
 - [x] Complete the TASK 1 TODO and commit your changes to this file (checking off the
-completed items so far) and `Polymorphism.java` (remove the word TODO and your bug fix).
+completed items so far) and `DataTypes.java` (remove the word TODO and your bug fix).
   - talk to those around you or your TA, then see the hints at the bottom of the readme if you get stuck.
   - the starter code is a simplified version of Tuesday's code demo. Think about how to use `instanceof` and casting to fix the bug in the code.
   - writing a getter method instead of accessing the file directly can be a good practice.
@@ -79,8 +83,8 @@ started working on the recipe in `recipe.md` together, and then each filled in t
 what they felt would make the most delicious cake!
 You'll notice that your repository already has two branches called `alice` and `bob`.
 
-- [ ] Checkout the `alice` branch.
-- [ ] Attempt to merge the `bob` branch into the `alice` branch using either IntelliJ or the Terminal.
+- [x] Checkout the `alice` branch.
+- [x] Attempt to merge the `bob` branch into the `alice` branch using either IntelliJ or the Terminal.
   - You will be prompted to resolve a merge conflict. To do this, you will need to pick and choose which
   parts of each recipe to keep.
   - Read what either `git` or `IntelliJ` tells you in order to complete the merge process.
@@ -111,8 +115,9 @@ Proceed to the second lab activity on Quercus!
 ## Hints and Tips
 
 ### TASK 1 TODO: Hints
-- Hint 1: For the field shadowing issue, use the getter method instead of accessing the field directly to get the correct polymorphic behavior.
-- Hint 2: For the casting issue, always use instanceof to check the actual object type before casting to avoid a runtime error.
+- Hint 1: you only need to change one line of code
+- Hint 2: unlike Python, an int has a maximum value that it can store (see Integer.MAX_VALUE).
+also see https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
 
 ### TASK 2 (and possibly other places): Note about Unsaved local changes
 
